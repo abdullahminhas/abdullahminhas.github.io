@@ -679,21 +679,21 @@ export const DATA = {
     // },
   ],
   testimonials: [
-    // {
-    //   quote:
-    //     "Abdullah consistently delivers impactful solutions with strong technical expertise and a collaborative approach, adding significant value to both the team and stakeholders. His adaptability, problem-solving skills, and commitment to excellence make him a standout contributor.",
-    //   author: {
-    //     name: "Jahan Zaib",
-    //     rating: 0,
-    //     designation: "Teamlead DSS",
-    //     avatar: {
-    //       src: "./jahanzaib.jpeg",
-    //       alt: "teamlead dss",
-    //     },
-    //   },
-    //   platform: "Defence Solution & System",
-    //   link: "https://dsstech.com.pk/",
-    // },
+    {
+      quote:
+        "Abdullah consistently delivers impactful solutions with strong technical expertise and a collaborative approach, adding significant value to both the team and stakeholders. His adaptability, problem-solving skills, and commitment to excellence make him a standout contributor.",
+      author: {
+        name: "Jahan Zaib",
+        rating: 0,
+        designation: "Teamlead DSS",
+        avatar: {
+          src: "./jahanzaib.jpeg",
+          alt: "teamlead dss",
+        },
+      },
+      platform: "Defence Solution & System",
+      link: "https://dsstech.com.pk/",
+    },
     {
       quote:
         "An excellent professional with above-average knowledge, good English, and quick responses. Delivered very fast. I will definitely reach out to him again.",
@@ -709,21 +709,21 @@ export const DATA = {
       platform: "Fiverr Review",
       link: "https://www.fiverr.com/mabdullahminhas",
     },
-    // {
-    //   quote:
-    //     "Excellent MERN full-stack developer! Delivered custom full-stack web development exactly as requested—clean, responsive, and fully functional, frontend to backend. Completed on time with great communication and attention to detail. Highly recommend this MERN stack expert for scalable, high-performance web applications! 💯",
-    //   author: {
-    //     name: "apkators",
-    //     rating: 5,
-    //     designation: "",
-    //     avatar: {
-    //       src: "./apkators.webp",
-    //       alt: "apkators",
-    //     },
-    //   },
-    //   platform: "Fiverr Review",
-    //   link: "https://www.fiverr.com/mabdullahminhas",
-    // },
+    {
+      quote:
+        "Excellent MERN full-stack developer! Delivered custom full-stack web development exactly as requested—clean, responsive, and fully functional, frontend to backend. Completed on time with great communication and attention to detail. Highly recommend this MERN stack expert for scalable, high-performance web applications! 💯",
+      author: {
+        name: "apkators",
+        rating: 5,
+        designation: "",
+        avatar: {
+          src: "./apkators.webp",
+          alt: "apkators",
+        },
+      },
+      platform: "Fiverr Review",
+      link: "https://www.fiverr.com/mabdullahminhas",
+    },
   ],
   footer: [
     {
@@ -732,12 +732,12 @@ export const DATA = {
       sublabel: "Send me an email",
       link: "mailto:aminhas1996@gmail.com",
     },
-    {
-      icon: Icons.whatsapp,
-      label: "+44 742 4947889",
-      sublabel: "Leave me a text",
-      link: `https://wa.me/447424947889?text=${encodeURIComponent(message)}`,
-    },
+    // {
+    //   icon: Icons.whatsapp,
+    //   label: "+44 742 4947889",
+    //   sublabel: "Leave me a text",
+    //   link: `https://wa.me/447424947889?text=${encodeURIComponent(message)}`,
+    // },
     {
       icon: Icons.fiverr,
       label: "Fiverr",
