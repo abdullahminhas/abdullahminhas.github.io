@@ -262,7 +262,8 @@ export default function Hero() {
                 <div>
                   <Link
                     href={cont.link}
-                    target={cont.label === "+44 742 4947889" ? "_blank" : ""}
+                    target="_blank"
+                    // target={cont.label === "+44 742 4947889" ? "_blank" : ""}
                     className={cn(cont.link === "#" && "cursor-default")}
                   >
                     <p className="text-sm font-medium text-foreground">
